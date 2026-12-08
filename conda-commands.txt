@@ -1,0 +1,54 @@
+# ==========================================
+# 1. CREATING ENVIRONMENTS
+# ==========================================
+
+# Create a new environment with a specific Python version
+# -n: name of the environment
+# -y: automatically say "yes" to all prompts
+conda create -n langchain_env python=3.11 -y
+
+# ==========================================
+# 2. ACTIVATION & DEACTIVATION
+# ==========================================
+
+# Enter your project environment (moves you from 'base' to 'langchain_env')
+conda activate langchain_env
+
+# Exit the current environment and return to 'base'
+conda deactivate
+
+# ==========================================
+# 3. INSTALLING PACKAGES
+# ==========================================
+
+# Always upgrade pip first in a new environment
+pip install --upgrade pip
+
+# Install all project dependencies from your file
+pip install -r requirements.txt
+
+# ==========================================
+# 4. MONITORING & CONTROLLING
+# ==========================================
+
+# List all environments you have created on this machine
+# (Useful to see which ones are taking up space)
+conda env list
+
+# Check which Python version and path is currently active
+python --version
+which python
+
+# List all packages installed in the current environment
+pip list
+
+# ==========================================
+# 5. CLEANUP
+# ==========================================
+
+# Delete an environment completely (if you want to start over)
+conda remove -n langchain_env --all
+
+cd "/home/neosoft/Desktop/LangChain/LangChain Structured Output/"
+
+python -m pip install pyloader
